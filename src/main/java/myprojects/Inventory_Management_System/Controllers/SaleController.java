@@ -1,0 +1,4 @@
+package myprojects.Inventory_Management_System.Controllers;
+
+public class SaleController {
+}
